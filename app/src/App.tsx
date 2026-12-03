@@ -7,10 +7,10 @@ type Project = { year: string; title: string; desc: string; tags: string[]; link
 
 const SECTIONS = [
     { id: 'about', key: '1', label: 'About' },
-    { id: 'writing', key: '2', label: 'Writing' },
-    { id: 'projects', key: '3', label: 'Projects' },
-    { id: 'experience', key: '4', label: 'Experience' },
-    { id: 'honors', key: '5', label: 'Honors' },
+    { id: 'projects', key: '2', label: 'Projects' },
+    { id: 'experience', key: '3', label: 'Experience' },
+    { id: 'honors', key: '4', label: 'Honors' },
+    { id: 'writing', key: '5', label: 'Writing' },
     { id: 'contact', key: '6', label: 'Contact' },
 ]
 
@@ -200,21 +200,6 @@ function App() {
                     </div>
                 </section>
 
-                <section id="writing">
-                    <div className="h2row">
-                        <h2 className="sec">Writing</h2>
-                        <a className="chip" href={`${BLOG}/archive/`} target="_blank" rel="noreferrer">All posts →</a>
-                    </div>
-                    {posts.map((p) => (
-                        <div className="news-item" key={p.href}>
-                            <div className="news-date">{p.date}</div>
-                            <div className="news-body">
-                                <a href={p.href} target="_blank" rel="noreferrer">{p.title}</a>: {p.blurb} <span className="area-badge">{p.cat}</span>
-                            </div>
-                        </div>
-                    ))}
-                </section>
-
                 <section id="projects">
                     <div className="h2row">
                         <h2 className="sec">Projects</h2>
@@ -261,6 +246,21 @@ function App() {
                             <div className="hl" key={i}><span className="yr">{h.yr}</span><span>{h.text}</span></div>
                         ))}
                     </div>
+                </section>
+
+                <section id="writing">
+                    <div className="h2row">
+                        <h2 className="sec">Writing</h2>
+                        <a className="chip" href={`${BLOG}/archive/`} target="_blank" rel="noreferrer">All posts →</a>
+                    </div>
+                    {posts.map((p) => (
+                        <div className="news-item" key={p.href}>
+                            <div className="news-date">{p.date}</div>
+                            <div className="news-body">
+                                <a href={p.href} target="_blank" rel="noreferrer">{p.title}</a>: {p.blurb} <span className="area-badge">{p.cat}</span>
+                            </div>
+                        </div>
+                    ))}
                 </section>
 
                 <section id="contact">
