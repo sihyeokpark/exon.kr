@@ -86,10 +86,6 @@ nav.topnav {
 }
 .icon-btn:hover { color: var(--accent); background: var(--accent-soft); }
 .nav-toggle { display: none; }
-.lang-toggle { display: inline-flex; margin-left: 6px; padding: 2px; border: 1px solid var(--line); border-radius: 100px; background: var(--card); }
-.lang-toggle button { border: 0; background: none; cursor: pointer; min-width: 30px; height: 24px; padding: 0 8px; border-radius: 100px; font: 600 12px/1 inherit; font-family: inherit; color: var(--muted); transition: color .15s, background .15s; }
-.lang-toggle button:hover { color: var(--ink); }
-.lang-toggle button.on { background: var(--ink); color: var(--bg); }
 
 main { max-width: var(--page-width); margin: 0 auto; padding: 0 24px 56px; }
 
