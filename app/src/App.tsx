@@ -32,7 +32,7 @@ const experience = [
 
 const honors = [
     { yr: '2026', text: <><b>Grand Prize</b> (Gyeonggi Governor’s Award), Gyeonggi Virtual Convergence Content Challenge</> },
-    { yr: '2026', text: <><b>Excellence Award</b>, SNU School of Transdisciplinary Innovations Startup Competition</> },
+    { yr: '', text: <><b>Excellence Award</b>, SNU School of Transdisciplinary Innovations Startup Competition</> },
     { yr: '', text: <><b>2nd Place</b>, NUS GreyHats CTF</> },
     { yr: '2024', text: <><b>10th Place</b>, Codegate CTF — Junior Division · <a href="https://blog.exon.kr/posts/ctf/2024/codegate_qual/" target="_blank" rel="noreferrer">review</a></> },
     { yr: '2023', text: <>Finalist, WACON CTF — Junior Division (Team ST3P)</> },
