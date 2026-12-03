@@ -27,8 +27,7 @@ const YEARS = Array.from(new Set(projects.map((p) => p.year)))
 
 const experience = [
     { lead: '2026 —', title: 'Seoul National University', sub: 'B.S. student, Electrical & Computer Engineering', trail: 'Seoul' },
-    { lead: '2023 — 2026', title: 'Korea Digital Media High School', sub: 'High school diploma', trail: 'Ansan' },
-    { lead: '2023 —', title: 'LUNA', sub: 'IT social-venture community solving everyday problems with technology', trail: 'Developer' },
+    { lead: '2023 — 2026', title: 'Korea Digital Media High School', sub: 'High school diploma · Developer at LUNA, an IT social-venture club solving everyday problems with technology', trail: 'Ansan' },
 ]
 
 const honors = [
